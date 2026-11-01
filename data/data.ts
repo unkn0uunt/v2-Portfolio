@@ -178,7 +178,7 @@ export const projects: Project[] = [
     projectDescription:
       "Farm-to-door marketplace for African agriculture — verified farms, fresh produce delivery, and a multi-category explore hub for consumers.",
     demoLink: "/works/farmx",
-    tools: ["React Native", "Expo", "TypeScript", "TailwindCSS", "NestJS", "Postgres"],
+    tools: ["React Native", "Expo", "TypeScript", "TailwindCSS", "Postgres"],
     category: "mobile",
     featured: true,
     visibility: "private",
