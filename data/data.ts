@@ -188,6 +188,32 @@ export const projects: Project[] = [
 
   // — Web (featured on homepage)
   {
+    id: "skylink-airlines",
+    projectName: "Skylink Airlines",
+    projectImage:
+      "https://res.cloudinary.com/dznd7vzlb/image/upload/v1797006546/Screenshot_2026-12-11_at_5.28.54_PM_yoptt7.png",
+    projectDescription:
+      "A passenger aviation brand concept site focused on dependable journeys, thoughtful service, and a clear, responsive visual identity.",
+    demoLink: "https://skylinkairlines.ng/",
+    tools: ["HTML5", "CSS"],
+    category: "web",
+    featured: true,
+    year: "2026",
+  },
+  {
+    id: "jetstream-aerotech",
+    projectName: "Jetstream AeroTech",
+    projectImage:
+      "https://res.cloudinary.com/dznd7vzlb/image/upload/v1797006550/Screenshot_2026-12-11_at_5.29.04_PM_z5wabu.png",
+    projectDescription:
+      "An aircraft maintenance and engineering brand concept site presenting technical capabilities through a precise, aviation-focused design.",
+    demoLink: "https://jetstreamaerotech.ng/",
+    tools: ["HTML5", "CSS"],
+    category: "web",
+    featured: true,
+    year: "2026",
+  },
+  {
     id: "acecore",
     projectName: "Acecore",
     projectImage:
